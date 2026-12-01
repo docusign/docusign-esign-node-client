@@ -57,6 +57,9 @@
       if (data.hasOwnProperty('appId')) {
         obj['appId'] = ApiClient.convertToType(data['appId'], 'String');
       }
+      if (data.hasOwnProperty('billingMethod')) {
+        obj['billingMethod'] = ApiClient.convertToType(data['billingMethod'], 'String');
+      }
       if (data.hasOwnProperty('connectionInstanceId')) {
         obj['connectionInstanceId'] = ApiClient.convertToType(data['connectionInstanceId'], 'String');
       }
@@ -84,6 +87,9 @@
       if (data.hasOwnProperty('tabRole')) {
         obj['tabRole'] = ApiClient.convertToType(data['tabRole'], 'String');
       }
+      if (data.hasOwnProperty('version')) {
+        obj['version'] = ApiClient.convertToType(data['version'], 'String');
+      }
     }
     return obj;
   }
@@ -93,6 +99,11 @@
    * @member {String} appId
    */
   exports.prototype['appId'] = undefined;
+  /**
+   * 
+   * @member {String} billingMethod
+   */
+  exports.prototype['billingMethod'] = undefined;
   /**
    * 
    * @member {String} connectionInstanceId
@@ -138,6 +149,11 @@
    * @member {String} tabRole
    */
   exports.prototype['tabRole'] = undefined;
+  /**
+   * 
+   * @member {String} version
+   */
+  exports.prototype['version'] = undefined;
 
 
 

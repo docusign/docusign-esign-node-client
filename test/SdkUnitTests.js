@@ -1052,7 +1052,7 @@ describe('SDK Unit Tests:', function (done) {
         var newLogoBytes = fs.readFileSync(path.resolve(__dirname, brandLogoPath));
         return accountsApi.deleteBrandLogoByType(accountId, currentBrand.brandId, 'Primary')
           .then(function () {
-            return accountsApi.updateBrandLogoByType(newLogoBytes, accountId, currentBrand.brandId, 'Primary');
+            return accountsApi.updateBrandLogoByType(accountId, currentBrand.brandId, 'Primary', newLogoBytes);
           })
           .then(function () {
             return accountsApi.getBrandLogoByType(accountId, currentBrand.brandId, 'Primary');

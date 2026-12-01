@@ -235,6 +235,9 @@
       if (data.hasOwnProperty('allowConnectUnifiedPayloadUI')) {
         obj['allowConnectUnifiedPayloadUI'] = ApiClient.convertToType(data['allowConnectUnifiedPayloadUI'], 'String');
       }
+      if (data.hasOwnProperty('allowConnectWorkspaceDocumentUI')) {
+        obj['allowConnectWorkspaceDocumentUI'] = ApiClient.convertToType(data['allowConnectWorkspaceDocumentUI'], 'String');
+      }
       if (data.hasOwnProperty('allowConnectWorkspaceUploadRequestUI')) {
         obj['allowConnectWorkspaceUploadRequestUI'] = ApiClient.convertToType(data['allowConnectWorkspaceUploadRequestUI'], 'String');
       }
@@ -405,6 +408,12 @@
       }
       if (data.hasOwnProperty('allowIDVLevel3Metadata')) {
         obj['allowIDVLevel3Metadata'] = SettingsMetadata.constructFromObject(data['allowIDVLevel3Metadata']);
+      }
+      if (data.hasOwnProperty('allowIdvPassiveRiskAssessment')) {
+        obj['allowIdvPassiveRiskAssessment'] = ApiClient.convertToType(data['allowIdvPassiveRiskAssessment'], 'String');
+      }
+      if (data.hasOwnProperty('allowIdvPassiveRiskAssessmentMetadata')) {
+        obj['allowIdvPassiveRiskAssessmentMetadata'] = SettingsMetadata.constructFromObject(data['allowIdvPassiveRiskAssessmentMetadata']);
       }
       if (data.hasOwnProperty('allowIDVPlatform')) {
         obj['allowIDVPlatform'] = ApiClient.convertToType(data['allowIDVPlatform'], 'String');
@@ -1672,6 +1681,12 @@
       if (data.hasOwnProperty('enableSAPAribaExtensionMetaData')) {
         obj['enableSAPAribaExtensionMetaData'] = SettingsMetadata.constructFromObject(data['enableSAPAribaExtensionMetaData']);
       }
+      if (data.hasOwnProperty('enableSAPSalesCloudApp')) {
+        obj['enableSAPSalesCloudApp'] = ApiClient.convertToType(data['enableSAPSalesCloudApp'], 'String');
+      }
+      if (data.hasOwnProperty('enableSAPSalesCloudAppMetadata')) {
+        obj['enableSAPSalesCloudAppMetadata'] = SettingsMetadata.constructFromObject(data['enableSAPSalesCloudAppMetadata']);
+      }
       if (data.hasOwnProperty('enableScheduledRelease')) {
         obj['enableScheduledRelease'] = ApiClient.convertToType(data['enableScheduledRelease'], 'String');
       }
@@ -1869,6 +1884,12 @@
       }
       if (data.hasOwnProperty('enableWorkdayHRAppMetadata')) {
         obj['enableWorkdayHRAppMetadata'] = SettingsMetadata.constructFromObject(data['enableWorkdayHRAppMetadata']);
+      }
+      if (data.hasOwnProperty('enableWorksheets')) {
+        obj['enableWorksheets'] = ApiClient.convertToType(data['enableWorksheets'], 'String');
+      }
+      if (data.hasOwnProperty('enableWorksheetsMetadata')) {
+        obj['enableWorksheetsMetadata'] = SettingsMetadata.constructFromObject(data['enableWorksheetsMetadata']);
       }
       if (data.hasOwnProperty('enforceTemplateNameUniqueness')) {
         obj['enforceTemplateNameUniqueness'] = ApiClient.convertToType(data['enforceTemplateNameUniqueness'], 'String');
@@ -2980,6 +3001,11 @@
   exports.prototype['allowConnectUnifiedPayloadUI'] = undefined;
   /**
    * 
+   * @member {String} allowConnectWorkspaceDocumentUI
+   */
+  exports.prototype['allowConnectWorkspaceDocumentUI'] = undefined;
+  /**
+   * 
    * @member {String} allowConnectWorkspaceUploadRequestUI
    */
   exports.prototype['allowConnectWorkspaceUploadRequestUI'] = undefined;
@@ -3263,6 +3289,16 @@
    * @member {module:model/SettingsMetadata} allowIDVLevel3Metadata
    */
   exports.prototype['allowIDVLevel3Metadata'] = undefined;
+  /**
+   * 
+   * @member {String} allowIdvPassiveRiskAssessment
+   */
+  exports.prototype['allowIdvPassiveRiskAssessment'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} allowIdvPassiveRiskAssessmentMetadata
+   */
+  exports.prototype['allowIdvPassiveRiskAssessmentMetadata'] = undefined;
   /**
    * 
    * @member {String} allowIDVPlatform
@@ -5375,6 +5411,16 @@
   exports.prototype['enableSAPAribaExtensionMetaData'] = undefined;
   /**
    * 
+   * @member {String} enableSAPSalesCloudApp
+   */
+  exports.prototype['enableSAPSalesCloudApp'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} enableSAPSalesCloudAppMetadata
+   */
+  exports.prototype['enableSAPSalesCloudAppMetadata'] = undefined;
+  /**
+   * 
    * @member {String} enableScheduledRelease
    */
   exports.prototype['enableScheduledRelease'] = undefined;
@@ -5703,6 +5749,16 @@
    * @member {module:model/SettingsMetadata} enableWorkdayHRAppMetadata
    */
   exports.prototype['enableWorkdayHRAppMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} enableWorksheets
+   */
+  exports.prototype['enableWorksheets'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} enableWorksheetsMetadata
+   */
+  exports.prototype['enableWorksheetsMetadata'] = undefined;
   /**
    * 
    * @member {String} enforceTemplateNameUniqueness

@@ -256,6 +256,12 @@
       if (data.hasOwnProperty('canSendEnvelopesViaSMSMetadata')) {
         obj['canSendEnvelopesViaSMSMetadata'] = SettingsMetadata.constructFromObject(data['canSendEnvelopesViaSMSMetadata']);
       }
+      if (data.hasOwnProperty('canViewTrustRecords')) {
+        obj['canViewTrustRecords'] = ApiClient.convertToType(data['canViewTrustRecords'], 'String');
+      }
+      if (data.hasOwnProperty('canViewTrustRecordsMetadata')) {
+        obj['canViewTrustRecordsMetadata'] = SettingsMetadata.constructFromObject(data['canViewTrustRecordsMetadata']);
+      }
       if (data.hasOwnProperty('disableDocumentUpload')) {
         obj['disableDocumentUpload'] = ApiClient.convertToType(data['disableDocumentUpload'], 'String');
       }
@@ -700,6 +706,16 @@
    * @member {module:model/SettingsMetadata} canSendEnvelopesViaSMSMetadata
    */
   exports.prototype['canSendEnvelopesViaSMSMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} canViewTrustRecords
+   */
+  exports.prototype['canViewTrustRecords'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} canViewTrustRecordsMetadata
+   */
+  exports.prototype['canViewTrustRecordsMetadata'] = undefined;
   /**
    * 
    * @member {String} disableDocumentUpload

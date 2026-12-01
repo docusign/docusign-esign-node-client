@@ -1945,7 +1945,7 @@ For example encode "Bob Smith" as "Bob%20Smith".
      * @param {module:api/UsersApi~updateSignatureImageCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link module:model/UserSignature}
      */
-    this.updateSignatureImage = function(imageBytes, accountId, userId, signatureId, imageType, optsOrCallback, callback) {
+    this.updateSignatureImage = function(accountId, userId, signatureId, imageType, imageBytes, optsOrCallback, callback) {
       optsOrCallback = optsOrCallback || {};
 
       if (typeof optsOrCallback === 'function') {

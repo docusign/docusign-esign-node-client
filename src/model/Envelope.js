@@ -153,14 +153,14 @@
       if (data.hasOwnProperty('envelopeAttachments')) {
         obj['envelopeAttachments'] = ApiClient.convertToType(data['envelopeAttachments'], [Attachment]);
       }
-      if (data.hasOwnProperty('envelopeClassification')) {
-        obj['envelopeClassification'] = ApiClient.convertToType(data['envelopeClassification'], 'String');
-      }
       if (data.hasOwnProperty('envelopeCustomMetadata')) {
         obj['envelopeCustomMetadata'] = EnvelopeCustomMetadata.constructFromObject(data['envelopeCustomMetadata']);
       }
       if (data.hasOwnProperty('envelopeDocuments')) {
         obj['envelopeDocuments'] = ApiClient.convertToType(data['envelopeDocuments'], [EnvelopeDocument]);
+      }
+      if (data.hasOwnProperty('envelopeFeatures')) {
+        obj['envelopeFeatures'] = ApiClient.convertToType(data['envelopeFeatures'], ['String']);
       }
       if (data.hasOwnProperty('envelopeId')) {
         obj['envelopeId'] = ApiClient.convertToType(data['envelopeId'], 'String');
@@ -471,11 +471,6 @@
   exports.prototype['envelopeAttachments'] = undefined;
   /**
    * 
-   * @member {String} envelopeClassification
-   */
-  exports.prototype['envelopeClassification'] = undefined;
-  /**
-   * 
    * @member {module:model/EnvelopeCustomMetadata} envelopeCustomMetadata
    */
   exports.prototype['envelopeCustomMetadata'] = undefined;
@@ -484,6 +479,11 @@
    * @member {Array.<module:model/EnvelopeDocument>} envelopeDocuments
    */
   exports.prototype['envelopeDocuments'] = undefined;
+  /**
+   * 
+   * @member {Array.<String>} envelopeFeatures
+   */
+  exports.prototype['envelopeFeatures'] = undefined;
   /**
    * The envelope ID of the envelope status that failed to post.
    * @member {String} envelopeId

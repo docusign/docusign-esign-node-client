@@ -133,11 +133,17 @@
       if (data.hasOwnProperty('canManageUsersMetadata')) {
         obj['canManageUsersMetadata'] = SettingsMetadata.constructFromObject(data['canManageUsersMetadata']);
       }
-      if (data.hasOwnProperty('canViewOnlyAccountAdminPages')) {
-        obj['canViewOnlyAccountAdminPages'] = ApiClient.convertToType(data['canViewOnlyAccountAdminPages'], 'String');
+      if (data.hasOwnProperty('canResetPasswords')) {
+        obj['canResetPasswords'] = ApiClient.convertToType(data['canResetPasswords'], 'String');
       }
-      if (data.hasOwnProperty('canViewOnlyAccountAdminPagesMetadata')) {
-        obj['canViewOnlyAccountAdminPagesMetadata'] = SettingsMetadata.constructFromObject(data['canViewOnlyAccountAdminPagesMetadata']);
+      if (data.hasOwnProperty('canResetPasswordsMetadata')) {
+        obj['canResetPasswordsMetadata'] = SettingsMetadata.constructFromObject(data['canResetPasswordsMetadata']);
+      }
+      if (data.hasOwnProperty('canViewAllAdminData')) {
+        obj['canViewAllAdminData'] = ApiClient.convertToType(data['canViewAllAdminData'], 'String');
+      }
+      if (data.hasOwnProperty('canViewAllAdminDataMetadata')) {
+        obj['canViewAllAdminDataMetadata'] = SettingsMetadata.constructFromObject(data['canViewAllAdminDataMetadata']);
       }
       if (data.hasOwnProperty('canViewUsers')) {
         obj['canViewUsers'] = ApiClient.convertToType(data['canViewUsers'], 'String');
@@ -278,14 +284,24 @@
   exports.prototype['canManageUsersMetadata'] = undefined;
   /**
    * 
-   * @member {String} canViewOnlyAccountAdminPages
+   * @member {String} canResetPasswords
    */
-  exports.prototype['canViewOnlyAccountAdminPages'] = undefined;
+  exports.prototype['canResetPasswords'] = undefined;
   /**
    * 
-   * @member {module:model/SettingsMetadata} canViewOnlyAccountAdminPagesMetadata
+   * @member {module:model/SettingsMetadata} canResetPasswordsMetadata
    */
-  exports.prototype['canViewOnlyAccountAdminPagesMetadata'] = undefined;
+  exports.prototype['canResetPasswordsMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} canViewAllAdminData
+   */
+  exports.prototype['canViewAllAdminData'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} canViewAllAdminDataMetadata
+   */
+  exports.prototype['canViewAllAdminDataMetadata'] = undefined;
   /**
    * 
    * @member {String} canViewUsers
