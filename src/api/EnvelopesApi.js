@@ -4940,6 +4940,7 @@ To retrieve the combined content replace the `{documentId}` parameter in the end
      * @param {String} optsOrCallback.dpi Sets the dpi for the image.
      * @param {String} optsOrCallback.maxHeight Sets the maximum height for the page image in pixels. The dpi is recalculated based on this setting.
      * @param {String} optsOrCallback.maxWidth Sets the maximum width for the page image in pixels. The dpi is recalculated based on this setting.
+     * @param {String} optsOrCallback.preferSvg When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
      * @param {String} optsOrCallback.showChanges 
      * @param {module:api/EnvelopesApi~getDocumentPageImageCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link Object}
@@ -4991,6 +4992,7 @@ To retrieve the combined content replace the `{documentId}` parameter in the end
         'dpi': optsOrCallback['dpi'],
         'max_height': optsOrCallback['maxHeight'],
         'max_width': optsOrCallback['maxWidth'],
+        'prefer_svg': optsOrCallback['preferSvg'],
         'show_changes': optsOrCallback['showChanges']
       };
       var headerParams = {
@@ -6182,6 +6184,7 @@ envelope specified by `envelopeId`.
      * @param {String} optsOrCallback.maxHeight 
      * @param {String} optsOrCallback.maxWidth 
      * @param {String} optsOrCallback.nocache 
+     * @param {String} optsOrCallback.preferSvg When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
      * @param {String} optsOrCallback.showChanges 
      * @param {String} optsOrCallback.startPosition 
      * @param {module:api/EnvelopesApi~getPagesCallback} callback The callback function, accepting three arguments: error, data, response
@@ -6230,6 +6233,7 @@ envelope specified by `envelopeId`.
         'max_height': optsOrCallback['maxHeight'],
         'max_width': optsOrCallback['maxWidth'],
         'nocache': optsOrCallback['nocache'],
+        'prefer_svg': optsOrCallback['preferSvg'],
         'show_changes': optsOrCallback['showChanges'],
         'start_position': optsOrCallback['startPosition']
       };
@@ -8378,7 +8382,7 @@ Each custom field used in an envelope must have a unique name.
      * @param {module:api/EnvelopesApi~updateDocumentCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link module:model/EnvelopeDocument}
      */
-    this.updateDocument = function(documentFileBytes, accountId, envelopeId, documentId, callback) {
+    this.updateDocument = function(accountId, envelopeId, documentId, documentFileBytes, callback) {
       var postBody = documentFileBytes;
 
       // verify the required parameter 'accountId' is set

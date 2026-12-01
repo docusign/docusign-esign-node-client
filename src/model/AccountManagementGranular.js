@@ -132,11 +132,20 @@
       if (data.hasOwnProperty('allowManageUsersMetadata')) {
         obj['allowManageUsersMetadata'] = SettingsMetadata.constructFromObject(data['allowManageUsersMetadata']);
       }
+      if (data.hasOwnProperty('allowResetPasswords')) {
+        obj['allowResetPasswords'] = ApiClient.convertToType(data['allowResetPasswords'], 'String');
+      }
+      if (data.hasOwnProperty('allowResetPasswordsMetadata')) {
+        obj['allowResetPasswordsMetadata'] = SettingsMetadata.constructFromObject(data['allowResetPasswordsMetadata']);
+      }
+      if (data.hasOwnProperty('allowViewAllAdminData')) {
+        obj['allowViewAllAdminData'] = ApiClient.convertToType(data['allowViewAllAdminData'], 'String');
+      }
+      if (data.hasOwnProperty('allowViewAllAdminDataMetadata')) {
+        obj['allowViewAllAdminDataMetadata'] = SettingsMetadata.constructFromObject(data['allowViewAllAdminDataMetadata']);
+      }
       if (data.hasOwnProperty('allowViewUsers')) {
         obj['allowViewUsers'] = ApiClient.convertToType(data['allowViewUsers'], 'String');
-      }
-      if (data.hasOwnProperty('viewOnlyAccountAdminPages')) {
-        obj['viewOnlyAccountAdminPages'] = ApiClient.convertToType(data['viewOnlyAccountAdminPages'], 'String');
       }
     }
     return obj;
@@ -274,14 +283,29 @@
   exports.prototype['allowManageUsersMetadata'] = undefined;
   /**
    * 
+   * @member {String} allowResetPasswords
+   */
+  exports.prototype['allowResetPasswords'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} allowResetPasswordsMetadata
+   */
+  exports.prototype['allowResetPasswordsMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} allowViewAllAdminData
+   */
+  exports.prototype['allowViewAllAdminData'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} allowViewAllAdminDataMetadata
+   */
+  exports.prototype['allowViewAllAdminDataMetadata'] = undefined;
+  /**
+   * 
    * @member {String} allowViewUsers
    */
   exports.prototype['allowViewUsers'] = undefined;
-  /**
-   * 
-   * @member {String} viewOnlyAccountAdminPages
-   */
-  exports.prototype['viewOnlyAccountAdminPages'] = undefined;
 
 
 

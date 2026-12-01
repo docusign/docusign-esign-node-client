@@ -104,7 +104,7 @@
         obj['logos'] = BrandLogos.constructFromObject(data['logos']);
       }
       if (data.hasOwnProperty('organizationBrandLogo')) {
-        obj['organizationBrandLogo'] = ApiClient.convertToType(data['organizationBrandLogo'], 'String');
+        obj['organizationBrandLogo'] = ApiClient.convertToType(data['organizationBrandLogo'], 'Blob');
       }
       if (data.hasOwnProperty('resources')) {
         obj['resources'] = BrandResourceUrls.constructFromObject(data['resources']);
@@ -195,7 +195,7 @@
   exports.prototype['logos'] = undefined;
   /**
    * 
-   * @member {String} organizationBrandLogo
+   * @member {Blob} organizationBrandLogo
    */
   exports.prototype['organizationBrandLogo'] = undefined;
   /**

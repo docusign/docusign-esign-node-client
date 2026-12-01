@@ -60,6 +60,9 @@
       if (data.hasOwnProperty('description')) {
         obj['description'] = ApiClient.convertToType(data['description'], 'String');
       }
+      if (data.hasOwnProperty('mode')) {
+        obj['mode'] = ApiClient.convertToType(data['mode'], 'String');
+      }
       if (data.hasOwnProperty('name')) {
         obj['name'] = ApiClient.convertToType(data['name'], 'String');
       }
@@ -92,6 +95,11 @@
    * @member {String} description
    */
   exports.prototype['description'] = undefined;
+  /**
+   * 
+   * @member {String} mode
+   */
+  exports.prototype['mode'] = undefined;
   /**
    * 
    * @member {String} name

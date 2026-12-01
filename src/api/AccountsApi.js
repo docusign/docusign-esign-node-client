@@ -3921,7 +3921,7 @@ You pass in the new version of the resource in the `Content-Disposition` header.
      * @param {Blob} logoFileBytes Brand logo binary Stream. Supported formats: JPG, GIF, PNG. Maximum file size: 300 KB. Recommended dimensions: 296 x 76 pixels (larger images will be resized). Changes may take up to one hour to display in all places
      * @param {module:api/AccountsApi~updateBrandLogoByTypeCallback} callback The callback function, accepting three arguments: error, data, response
      */
-    this.updateBrandLogoByType = function(logoFileBytes, accountId, brandId, logoType, callback) {
+    this.updateBrandLogoByType = function(accountId, brandId, logoType, logoFileBytes, callback) {
       var postBody = logoFileBytes;
 
       // verify the required parameter 'accountId' is set

@@ -139,6 +139,12 @@
       if (data.hasOwnProperty('hideUseATemplateMetadata')) {
         obj['hideUseATemplateMetadata'] = SettingsMetadata.constructFromObject(data['hideUseATemplateMetadata']);
       }
+      if (data.hasOwnProperty('isNetworkConfigCustodian')) {
+        obj['isNetworkConfigCustodian'] = ApiClient.convertToType(data['isNetworkConfigCustodian'], 'String');
+      }
+      if (data.hasOwnProperty('isNetworkConfigCustodianMetadata')) {
+        obj['isNetworkConfigCustodianMetadata'] = SettingsMetadata.constructFromObject(data['isNetworkConfigCustodianMetadata']);
+      }
       if (data.hasOwnProperty('orderBasedRecipientIdGeneration')) {
         obj['orderBasedRecipientIdGeneration'] = ApiClient.convertToType(data['orderBasedRecipientIdGeneration'], 'String');
       }
@@ -307,6 +313,16 @@
    * @member {module:model/SettingsMetadata} hideUseATemplateMetadata
    */
   exports.prototype['hideUseATemplateMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} isNetworkConfigCustodian
+   */
+  exports.prototype['isNetworkConfigCustodian'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} isNetworkConfigCustodianMetadata
+   */
+  exports.prototype['isNetworkConfigCustodianMetadata'] = undefined;
   /**
    * 
    * @member {String} orderBasedRecipientIdGeneration

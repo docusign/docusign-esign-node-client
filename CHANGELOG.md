@@ -2,6 +2,22 @@
 See [DocuSign Support Center](https://support.docusign.com/en/releasenotes/) for Product Release Notes.
 
 
+## [v11.0.0] - eSignature API v2.1-26.4.00.01 - 2026-11-25
+### Breaking Changes
+- File bytes are now the last argument of `EnvelopesApi.updateDocument`, `AccountsApi.updateBrandLogoByType` and `UsersApi.updateSignatureImage`, matching the documentation (DCM-16665). Update calls that passed the bytes first.
+- Removed `envelopeClassification` from `Envelope`, `EnvelopeDefinition`, `EnvelopeGenAndSend` and `EnvelopeTemplate`; use the new `envelopeFeatures` (array of strings).
+- Removed `viewOnlyAccountAdminPages` and `canViewOnlyAccountAdminPages` (+ `Metadata`); the `allowViewAllAdminData` / `canViewAllAdminData` fields were added.
+- `Brand.organizationBrandLogo` type changed from `String` to `Blob`.
+- Removed the restricted Insights APIs: `InsightsApi`, `TemplatesApi.getCompletionRateForTemplate` / `getCompletionRateForTemplateOwner`, and the models `RecommendationInfo`, `RecommendationsListRequest`, `RecommendationsListResponse`, `SenderCompletionInfo`, `TemplateCompletionInfo`, `TemplateCompletionRateResponse`, `UserCompletionRateResponse`.
+
+### Added
+- `preferSvg` option on `getPages` and `getDocumentPageImage` (envelopes and templates).
+- `envelopeFeatures`, plus new account and user settings (for example `allowResetPasswords`, `canResetPasswords`, `canViewTrustRecords`, `enableWorksheets`), `ExtendPaymentConfiguration.billingMethod` and `version`, and `ExtendPaymentLineItem.mode`.
+
+### Changed
+- Added support for version v2.1-26.4.00.01 of the DocuSign ESignature API.
+- Updated the SDK release version.
+
 ## [v10.1.0] - eSignature API v2.1-26.3.01.02 - 2026-09-30
 ### Changed
 - Added support for version v2.1-26.3.01.02 of the DocuSign ESignature API.
