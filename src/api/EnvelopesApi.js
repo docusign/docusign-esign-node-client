@@ -7675,6 +7675,7 @@ Client applications should check that the statuses they are requesting make sens
      * @param {String} envelopeId The envelopeId Guid of the envelope being accessed.
      * @param {Object} optsOrCallback Optional parameters, if you are passing no optional parameters, you can either pass a null or omit this parameter entirely.
      * @param {String} optsOrCallback.include The possible values are:  matching_applied - This returns template matching information for the template.
+     * @param {String} optsOrCallback.matchingMode 
      * @param {module:api/EnvelopesApi~listTemplatesCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link module:model/TemplateInformation}
      */
@@ -7710,7 +7711,8 @@ Client applications should check that the statuses they are requesting make sens
         'envelopeId': envelopeId
       };
       var queryParams = {
-        'include': optsOrCallback['include']
+        'include': optsOrCallback['include'],
+        'matching_mode': optsOrCallback['matchingMode']
       };
       var headerParams = {
       };
@@ -7745,6 +7747,7 @@ Client applications should check that the statuses they are requesting make sens
      * @param {String} documentId The ID of the document being accessed.
      * @param {Object} optsOrCallback Optional parameters, if you are passing no optional parameters, you can either pass a null or omit this parameter entirely.
      * @param {String} optsOrCallback.include 
+     * @param {String} optsOrCallback.matchingMode 
      * @param {module:api/EnvelopesApi~listTemplatesForDocumentCallback} callback The callback function, accepting three arguments: error, data, response
      * data is of type: {@link module:model/TemplateInformation}
      */
@@ -7786,7 +7789,8 @@ Client applications should check that the statuses they are requesting make sens
         'documentId': documentId
       };
       var queryParams = {
-        'include': optsOrCallback['include']
+        'include': optsOrCallback['include'],
+        'matching_mode': optsOrCallback['matchingMode']
       };
       var headerParams = {
       };

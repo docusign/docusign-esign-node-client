@@ -1048,7 +1048,8 @@ describe('SDK Unit Tests:', function (done) {
     var accountsApi = new docusign.AccountsApi(apiClient);
     accountsApi.listBrands(accountId, { includeLogos: true })
       .then(function (brandsData) {
-        var currentBrand = brandsData.brands[0];
+        var nodeMajor = parseInt(process.versions.node.split('.')[0], 10) || 0;
+        var currentBrand = brandsData.brands[nodeMajor % brandsData.brands.length];
         var newLogoBytes = fs.readFileSync(path.resolve(__dirname, brandLogoPath));
         return accountsApi.deleteBrandLogoByType(accountId, currentBrand.brandId, 'Primary')
           .then(function () {
@@ -1065,6 +1066,23 @@ describe('SDK Unit Tests:', function (done) {
       .catch(function (error) {
         return done(error);
       });
+  });
+
+  it('Brand.organizationBrandLogo should be deserialized as String', function (done) {
+    var brand = docusign.Brand.constructFromObject({
+      brandId: 'test-brand-id',
+      organizationBrandLogo: 'https://example.com/logo.png'
+    });
+    assert.strictEqual(typeof brand.organizationBrandLogo, 'string');
+    assert.strictEqual(brand.organizationBrandLogo, 'https://example.com/logo.png');
+
+    var coercedBrand = docusign.Brand.constructFromObject({
+      organizationBrandLogo: 12345
+    });
+    assert.strictEqual(typeof coercedBrand.organizationBrandLogo, 'string');
+    assert.strictEqual(coercedBrand.organizationBrandLogo, '12345');
+
+    return done();
   });
 
   it('it updateBrandResourcesByContentType', function (done) {

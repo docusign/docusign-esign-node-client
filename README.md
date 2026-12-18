@@ -5,6 +5,8 @@
 
 The Docusign SDK makes integrating Docusign into your apps and websites a seamless experience.
 
+> **Security Advisory (Node.js):** Two Node.js vulnerabilities (CVE-2026-111497, CVE-2026-105481) may indirectly affect Node SDK requests. Upgrade Node.js to `22.23.4+`, `24.22.1+`, or `26.12.1+`. See the [Docusign Developer Center security notice](https://developers.docusign.com/docs/esign-rest-api/sdks/node) for details.
+
 ## Table of Contents
 - [Introduction](#introduction)
 - [Installation](#installation)
@@ -32,7 +34,7 @@ This client SDK is provided as open source, which enables you to customize its f
 <a id="versionInformation"></a>
 ### Version Information
 - **API version**: v2.1
-- **Latest SDK version**: 11.0.0
+- **Latest SDK version**: 12.0.0
 
 <a id="requirements"></a>
 ## Requirements

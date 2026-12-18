@@ -1831,6 +1831,12 @@
       if (data.hasOwnProperty('enableStrikeThroughMetadata')) {
         obj['enableStrikeThroughMetadata'] = SettingsMetadata.constructFromObject(data['enableStrikeThroughMetadata']);
       }
+      if (data.hasOwnProperty('enableSuccessFactorsApp')) {
+        obj['enableSuccessFactorsApp'] = ApiClient.convertToType(data['enableSuccessFactorsApp'], 'String');
+      }
+      if (data.hasOwnProperty('enableSuccessFactorsAppMetadata')) {
+        obj['enableSuccessFactorsAppMetadata'] = SettingsMetadata.constructFromObject(data['enableSuccessFactorsAppMetadata']);
+      }
       if (data.hasOwnProperty('enableTickets')) {
         obj['enableTickets'] = ApiClient.convertToType(data['enableTickets'], 'String');
       }
@@ -5659,6 +5665,16 @@
    * @member {module:model/SettingsMetadata} enableStrikeThroughMetadata
    */
   exports.prototype['enableStrikeThroughMetadata'] = undefined;
+  /**
+   * 
+   * @member {String} enableSuccessFactorsApp
+   */
+  exports.prototype['enableSuccessFactorsApp'] = undefined;
+  /**
+   * 
+   * @member {module:model/SettingsMetadata} enableSuccessFactorsAppMetadata
+   */
+  exports.prototype['enableSuccessFactorsAppMetadata'] = undefined;
   /**
    * 
    * @member {String} enableTickets

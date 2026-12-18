@@ -54,6 +54,9 @@
     if (data) {
       obj = obj || new exports();
 
+      if (data.hasOwnProperty('collapsed')) {
+        obj['collapsed'] = ApiClient.convertToType(data['collapsed'], 'String');
+      }
       if (data.hasOwnProperty('documentEndPage')) {
         obj['documentEndPage'] = ApiClient.convertToType(data['documentEndPage'], 'String');
       }
@@ -63,10 +66,27 @@
       if (data.hasOwnProperty('matchPercentage')) {
         obj['matchPercentage'] = ApiClient.convertToType(data['matchPercentage'], 'String');
       }
+      if (data.hasOwnProperty('selected')) {
+        obj['selected'] = ApiClient.convertToType(data['selected'], 'String');
+      }
+      if (data.hasOwnProperty('templateDocumentId')) {
+        obj['templateDocumentId'] = ApiClient.convertToType(data['templateDocumentId'], 'String');
+      }
+      if (data.hasOwnProperty('templateEndPage')) {
+        obj['templateEndPage'] = ApiClient.convertToType(data['templateEndPage'], 'String');
+      }
+      if (data.hasOwnProperty('templateStartPage')) {
+        obj['templateStartPage'] = ApiClient.convertToType(data['templateStartPage'], 'String');
+      }
     }
     return obj;
   }
 
+  /**
+   * 
+   * @member {String} collapsed
+   */
+  exports.prototype['collapsed'] = undefined;
   /**
    * 
    * @member {String} documentEndPage
@@ -82,6 +102,26 @@
    * @member {String} matchPercentage
    */
   exports.prototype['matchPercentage'] = undefined;
+  /**
+   * 
+   * @member {String} selected
+   */
+  exports.prototype['selected'] = undefined;
+  /**
+   * 
+   * @member {String} templateDocumentId
+   */
+  exports.prototype['templateDocumentId'] = undefined;
+  /**
+   * 
+   * @member {String} templateEndPage
+   */
+  exports.prototype['templateEndPage'] = undefined;
+  /**
+   * 
+   * @member {String} templateStartPage
+   */
+  exports.prototype['templateStartPage'] = undefined;
 
 
 

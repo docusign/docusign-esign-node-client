@@ -2,6 +2,18 @@
 See [DocuSign Support Center](https://support.docusign.com/en/releasenotes/) for Product Release Notes.
 
 
+## [v12.0.0] - eSignature API v2.1-26.4.00.02 - 2026-12-10
+### Breaking Changes
+- `Brand.organizationBrandLogo` type changed from `Blob` to `String`.
+
+### Added
+- `matchingMode` option on `EnvelopesApi.listTemplates` and `EnvelopesApi.listTemplatesForDocument`, plus `TemplateInformation.matchingMode`.
+- `AccountSettingsInformation.enableSuccessFactorsApp` (+ `Metadata`), and new `TemplateMatch` fields (`collapsed`, `selected`, `templateDocumentId`, `templateStartPage`, `templateEndPage`).
+
+### Changed
+- Added support for version v2.1-26.4.00.02 of the DocuSign ESignature API.
+- Updated the SDK release version.
+
 ## [v11.0.0] - eSignature API v2.1-26.4.00.01 - 2026-11-25
 ### Breaking Changes
 - File bytes are now the last argument of `EnvelopesApi.updateDocument`, `AccountsApi.updateBrandLogoByType` and `UsersApi.updateSignatureImage`, matching the documentation (DCM-16665). Update calls that passed the bytes first.
