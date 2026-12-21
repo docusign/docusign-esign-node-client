@@ -54,6 +54,9 @@
     if (data) {
       obj = obj || new exports();
 
+      if (data.hasOwnProperty('matchingMode')) {
+        obj['matchingMode'] = ApiClient.convertToType(data['matchingMode'], 'String');
+      }
       if (data.hasOwnProperty('templates')) {
         obj['templates'] = ApiClient.convertToType(data['templates'], [TemplateSummary]);
       }
@@ -61,6 +64,11 @@
     return obj;
   }
 
+  /**
+   * 
+   * @member {String} matchingMode
+   */
+  exports.prototype['matchingMode'] = undefined;
   /**
    * 
    * @member {Array.<module:model/TemplateSummary>} templates
